@@ -69,4 +69,5 @@ SOFTWARE.
     <string name="one_time_payment">(Einmalzahlung)</string>
     <string name="tap_to_buy">(zum Kaufen tippen)</string>
     <string name="pro_features_intro">Zusätzliche Pro-Funktionen freischalten:</string>
+    <string name="unknown">Unbekannt</string>
 </resources>

@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Proszę wybrać tę część w następnym widoku.</string>
     <string name="please_allow_in_app_info_permissions">Proszę udzielić uprawnień w informacjach o aplikacji -> Uprawnienia</string>
     <string name="cannot_dnd">Nie można wyłączyć dzwonienia i wibracji. Proszę udzielić dostępu z Android ustawienia -> Aplikacje i powiadomienia -> Zaawansowane -> Specjalny dostęp do aplikacji -> Dostęp do trybu Nie przeszkadzaj</string>
+    <string name="info_storage_access_required">Wymagany dostęp do pamięci</string>
 </resources>

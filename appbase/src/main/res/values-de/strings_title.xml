@@ -406,4 +406,26 @@ SOFTWARE.
     <string name="title_active">Aktiv</string>
     <string name="title_unlocked">Freigeschaltet</string>
     <string name="title_available_products">Verfügbare Produkte</string>
+    <string name="title_pro_feature">Pro-Funktion</string>
+    <string name="title_added_successfully">Erfolgreich hinzugefügt</string>
+    <string name="title_microphone">Mikrofon</string>
+    <string name="title_headphones">Kopfhörer</string>
+    <string name="title_unit">Einheit</string>
+    <string name="title_data_representation">Datendarstellung</string>
+    <string name="title_output_data_type">Ausgabedatentyp</string>
+    <string name="title_mode_bin">Binär</string>
+    <string name="title_mode_dec">Dezimal</string>
+    <string name="title_on_color">EIN-Farbe</string>
+    <string name="title_off_color">AUS-Farbe</string>
+    <string name="title_handle_color">Grifffarbe</string>
+    <string name="title_endianness_byte_order">Byte-Reihenfolge (Endianness)</string>
+    <string name="title_output_mode">Ausgabemodus</string>
+    <string name="title_locale">Region</string>
+    <string name="title_language">Sprache</string>
+    <string name="title_voice">Stimme</string>
+    <string name="title_pitch">Tonhöhe</string>
+    <string name="title_speaking_rate">Sprechrate</string>
+    <string name="title_target_bucket">Ziel-Bucket</string>
+    <string name="title_sample_rate">Abtastrate</string>
+    <string name="title_model_file">Modelldatei</string>
 </resources>

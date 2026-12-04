@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Будь ласка, виберіть цей каталог в наступному вікні.</string>
     <string name="please_allow_in_app_info_permissions">Будь ласка, Надайте дозволи в Інформація про додаток -&gt; Дозволи</string>
     <string name="cannot_dnd">Не вдається відключити звук і вібрацію. Будь ласка, надайте доступ в Налаштування Android -> Програми та сповіщення -> Розширене -> Спеціальний доступ до програм -> Доступ без відволікань.</string>
+    <string name="info_storage_access_required">Потрібен доступ до сховища</string>
 </resources>

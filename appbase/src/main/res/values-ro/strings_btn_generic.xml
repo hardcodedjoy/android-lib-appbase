@@ -91,4 +91,5 @@ SOFTWARE.
     <string name="btn_plus_new">+ nou</string>
     <string name="btn_merge">Combină</string>
     <string name="btn_restore_purchases">Restaurați achizițiile</string>
+    <string name="btn_grant_access">Acordați acces</string>
 </resources>

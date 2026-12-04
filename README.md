@@ -1,6 +1,6 @@
 # AppBase
 
-<code>com.hardcodedjoy.appbase</code> <code>v2.5.0</code><br/>
+<code>com.hardcodedjoy.appbase</code> <code>v2.5.1</code><br/>
 minSdkVersion: <code>19</code><br/>
 targetSdkVersion: <code>36</code><br/>
 

@@ -54,19 +54,19 @@ public class CvMain extends CvTMSLL {
                 () -> getActivity().setWindowDisplayMode(
                         SingleActivity.WindowDisplayMode.IMMERSIVE_FULLSCREEN)));
         ops.add(new Option(com.hardcodedjoy.appbase.R.drawable.ic_exit_fullscreen_1,
-                com.hardcodedjoy.appbase.R.string.normal_not_fullscreen,
+                "THEMED_FG",
                 () -> getActivity().setWindowDisplayMode(
                         SingleActivity.WindowDisplayMode.NORMAL_BARS_THEMED_FG)));
         ops.add(new Option(com.hardcodedjoy.appbase.R.drawable.ic_exit_fullscreen_1,
-                com.hardcodedjoy.appbase.R.string.normal_not_fullscreen,
+                "THEMED_BG",
                 () -> getActivity().setWindowDisplayMode(
                         SingleActivity.WindowDisplayMode.NORMAL_BARS_THEMED_BG)));
         ops.add(new Option(com.hardcodedjoy.appbase.R.drawable.ic_exit_fullscreen_1,
-                com.hardcodedjoy.appbase.R.string.normal_not_fullscreen,
+                "BARS_BLACK",
                 () -> getActivity().setWindowDisplayMode(
                         SingleActivity.WindowDisplayMode.NORMAL_BARS_BLACK)));
         ops.add(new Option(com.hardcodedjoy.appbase.R.drawable.ic_exit_fullscreen_1,
-                com.hardcodedjoy.appbase.R.string.normal_not_fullscreen,
+                "BB_HIDE_NOTIF",
                 () -> getActivity().setWindowDisplayMode(
                         SingleActivity.WindowDisplayMode.NORMAL_BARS_BLACK_HIDE_NOTIFICATIONS)));
 

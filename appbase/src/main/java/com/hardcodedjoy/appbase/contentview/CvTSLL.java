@@ -81,5 +81,8 @@ public class CvTSLL extends ContentView { // Content View with Title and LL in S
         // else:
         ivTitleIcon.setImageResource(iconResId);
         ivTitleIcon.setVisibility(VISIBLE);
+
+        // TODO (add here pending TODOs like new strings, bug fixes, etc.)
+        // ...
     }
 }

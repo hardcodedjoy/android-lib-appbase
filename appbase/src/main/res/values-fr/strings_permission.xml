@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Veuillez sélectionner ce dossier dans la vue suivante.</string>
     <string name="please_allow_in_app_info_permissions">Veuillez autoriser les autorisations dans les Informations sur l\'application -&gt; Autorisations</string>
     <string name="cannot_dnd">Impossible de désactiver la sonnerie et les vibrations. Veuillez accorder l\'accès à partir des Paramètres Android -> Applications et notifications -> Options avancées -> Applis : accès spécial -> Accès \"Ne pas déranger\"</string>
+    <string name="info_storage_access_required">Accès au stockage requis</string>
 </resources>

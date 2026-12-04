@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Selezionare la cartella nella vista successiva.</string>
     <string name="please_allow_in_app_info_permissions">Consenti i permessi nelle informazioni sull\'app -> Permessi</string>
     <string name="cannot_dnd">Non è possibile disabilitare suoni e vibrazioni. Concedere l\'accesso da Android impostazioni -> App e notifiche -> Avanzate -> Accesso speciale all\'app -> Accesso a Non disturbare</string>
+    <string name="info_storage_access_required">Accesso allo spazio di archiviazione richiesto</string>
 </resources>

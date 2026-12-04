@@ -69,4 +69,5 @@ SOFTWARE.
     <string name="one_time_payment">(plată o singură dată)</string>
     <string name="tap_to_buy">(click pentru a cumpăra)</string>
     <string name="pro_features_intro">Deblocați funcții pro suplimentare:</string>
+    <string name="unknown">necunoscut</string>
 </resources>

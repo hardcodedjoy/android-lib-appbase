@@ -90,4 +90,5 @@ SOFTWARE.
     <string name="please_choose_plan">Elija un plan a continuación para disfrutar de estos beneficios.</string>
     <string name="purchases_successfully_restored">¡Compras restauradas con éxito!</string>
     <string name="no_prev_purchases_found">No se encontraron compras anteriores para esta cuenta de Google.</string>
+    <string name="you_already_own_this_item">Ya tienes este artículo.</string>
 </resources>

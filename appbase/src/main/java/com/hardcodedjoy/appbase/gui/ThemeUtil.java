@@ -72,6 +72,8 @@ public class ThemeUtil {
         boolean lightBarsNotDark;
 
         switch(activity.getWindowDisplayMode()) {
+            case IMMERSIVE_FULLSCREEN:
+                return;
             case NORMAL_BARS_THEMED_FG:
                 lightBarsNotDark = currentThemeIsDarkNotLight(activity);
                 break;
@@ -104,8 +106,7 @@ public class ThemeUtil {
         } else {
             if(Build.VERSION.SDK_INT < 30) {
                 //noinspection deprecation
-                decorView.setSystemUiVisibility(
-                        View.SYSTEM_UI_FLAG_VISIBLE);
+                decorView.setSystemUiVisibility(View.SYSTEM_UI_FLAG_VISIBLE);
             } else {
                 if(Build.VERSION.SDK_INT < 35) {
                     //noinspection deprecation
@@ -115,7 +116,7 @@ public class ThemeUtil {
                 WindowInsetsControllerCompat controller = WindowCompat
                         .getInsetsController(window, window.getDecorView());
                 controller.setAppearanceLightStatusBars(false); // white text and icons
-                controller.setAppearanceLightNavigationBars(false); // white icons*/
+                controller.setAppearanceLightNavigationBars(false); // white icons
             }
         }
     }

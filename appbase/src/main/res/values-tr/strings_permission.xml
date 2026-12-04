@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Lütfen sonraki görünümde klasörü seçin.</string>
     <string name="please_allow_in_app_info_permissions">Lütfen Uygulama bilgileri -&gt; İzinler\'de izinleri onaylayın</string>
     <string name="cannot_dnd">Çalma ve titreşimi devre dışı bırakılamıyor. Lütfen Android ayarları -> Uygulamalar ve bildirimler -> Gelişmiş -> Özel uygulama erişimi -> Rahatsız etme erişimine izin verin.</string>
+    <string name="info_storage_access_required">Depolama Erişimi Gerekli</string>
 </resources>

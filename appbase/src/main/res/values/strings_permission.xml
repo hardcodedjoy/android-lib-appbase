@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Please select that folder in the next view.</string>
     <string name="please_allow_in_app_info_permissions">Please allow permissions in App info -&gt; Permissions</string>
     <string name="cannot_dnd">Can not disable ringing and vibration. Please grant access from Android settings -> Apps and notifications -> Advanced -> Special app access -> Do Not Disturb Access</string>
+    <string name="info_storage_access_required">Storage Access Required</string>
 </resources>

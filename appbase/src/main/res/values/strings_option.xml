@@ -219,4 +219,6 @@ SOFTWARE.
     <string name="option_camera_input">camera input</string>
     <string name="option_apply_to_all">apply to all</string>
     <string name="option_system_default">system default</string>
+    <string name="option_empty">empty</string>
+    <string name="option_none">none</string>
 </resources>

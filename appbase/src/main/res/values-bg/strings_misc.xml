@@ -69,4 +69,5 @@ SOFTWARE.
     <string name="one_time_payment">(еднократно плащане)</string>
     <string name="tap_to_buy">(натиснете за покупка)</string>
     <string name="pro_features_intro">Отключете допълнителни про функции:</string>
+    <string name="unknown">неизвестно</string>
 </resources>

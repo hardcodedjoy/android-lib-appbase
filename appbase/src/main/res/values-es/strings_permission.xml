@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Por favor, seleccione esa carpeta en la siguiente vista.</string>
     <string name="please_allow_in_app_info_permissions">Por favor, permita permisos en Información de la aplicación -> Permisos</string>
     <string name="cannot_dnd">No se puede desactivar el sonido y la vibración. Por favor, permita el acceso desde Configuración de Android -> Aplicaciones y notificaciones -> Avanzado -> Acceso especial a la aplicación -> Acceso a No molestar</string>
+    <string name="info_storage_access_required">Se requiere acceso al almacenamiento</string>
 </resources>

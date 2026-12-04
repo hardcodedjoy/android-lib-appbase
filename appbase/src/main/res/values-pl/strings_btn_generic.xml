@@ -91,4 +91,5 @@ SOFTWARE.
     <string name="btn_plus_new">+ nowy</string>
     <string name="btn_merge">Scal</string>
     <string name="btn_restore_purchases">Przywróć zakupy</string>
+    <string name="btn_grant_access">Udziel dostępu</string>
 </resources>

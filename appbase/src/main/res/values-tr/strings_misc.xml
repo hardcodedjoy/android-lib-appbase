@@ -69,4 +69,5 @@ SOFTWARE.
     <string name="one_time_payment">(tek seferlik ödeme)</string>
     <string name="tap_to_buy">(satın almak için dokunun)</string>
     <string name="pro_features_intro">Ek pro özelliklerin kilidini açın:</string>
+    <string name="unknown">bilinmeyen</string>
 </resources>

@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Vă rugăm să selectați acel folder în următoarea vizualizare.</string>
     <string name="please_allow_in_app_info_permissions">Vă rugăm să acordați permisiunile în Informații aplicație -&gt; Permisiuni</string>
     <string name="cannot_dnd">Nu s-a reușit dezactivarea soneriei și a vibrațiilor. Vă rugăm să permiteți accesul din Setările Android -> Aplicații și notificări -> Avansat -> Acces special aplicații -> Acces Nu deranjați</string>
+    <string name="info_storage_access_required">Este necesar accesul la stocare</string>
 </resources>

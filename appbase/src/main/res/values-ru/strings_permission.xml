@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Пожалуйста, выберите эту папку в следующем представлении.</string>
     <string name="please_allow_in_app_info_permissions">Предоставьте разрешения в Информации о приложении -&gt; Разрешения</string>
     <string name="cannot_dnd">Невозможно отключить звон и вибрацию. Пожалуйста, предоставьте доступ через настройки Android -> Приложения и уведомления -> Дополнительно -> Специальный доступ -> Доступ к функции \"Не беспокоить\"</string>
+    <string name="info_storage_access_required">Требуется доступ к хранилищу</string>
 </resources>

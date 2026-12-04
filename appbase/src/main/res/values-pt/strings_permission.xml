@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Selecione essa pasta na próxima exibição.</string>
     <string name="please_allow_in_app_info_permissions">Permita permissões nas informações do aplicativo -> Permissões</string>
     <string name="cannot_dnd">Não é possível desativar toques e vibrações. Conceda acesso em Configurações do Android -> Apps e notificações -> Avançadas -> Acesso especial do app -> Acesso ao Não perturbe</string>
+    <string name="info_storage_access_required">Acesso ao armazenamento necessário</string>
 </resources>

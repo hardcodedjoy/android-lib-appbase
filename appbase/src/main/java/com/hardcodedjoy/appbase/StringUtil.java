@@ -248,25 +248,25 @@ public class StringUtil {
 	}
 
 	static public String getSizeInKB(long sizeInBytes) {
-		return df1.format(sizeInBytes/1024.0) + " "
+		return df1.format(sizeInBytes/1_000.0) + " "
 				+ ContentView.getString(R.string.unit_kilobytes);
 	}
 
 	static public String getSizeInMB(long sizeInBytes) {
-		return df1.format(sizeInBytes/1048576.0) + " "
+		return df1.format(sizeInBytes/1_000_000.0) + " "
 				+ ContentView.getString(R.string.unit_megabytes);
 	}
 
 	static public String getSizeInGB(long sizeInBytes) {
-		return df1.format(sizeInBytes/1073741824.0) + " "
+		return df1.format(sizeInBytes/1_000_000_000.0) + " "
 				+ ContentView.getString(R.string.unit_gigabytes);
 	}
 
 	static public String getSize(long sizeInBytes) {
-		if(sizeInBytes >= 1024L*1024L*1024L) { return StringUtil.getSizeInGB(sizeInBytes); }
-		if(sizeInBytes >= 1024*1024)         { return StringUtil.getSizeInMB(sizeInBytes); }
-		if(sizeInBytes >= 1024)              { return StringUtil.getSizeInKB(sizeInBytes); }
-		                                     { return StringUtil.getSizeInB (sizeInBytes); }
+		if(sizeInBytes >= 1_000_000_000L) { return StringUtil.getSizeInGB(sizeInBytes); }
+		if(sizeInBytes >= 1_000_000L)     { return StringUtil.getSizeInMB(sizeInBytes); }
+		if(sizeInBytes >= 1_000L)         { return StringUtil.getSizeInKB(sizeInBytes); }
+		                                  { return StringUtil.getSizeInB (sizeInBytes); }
 	}
 
 	static public int getPluralStringId(int count, int resIdItem, int resIdItemsA, int resIdItemsOv) {

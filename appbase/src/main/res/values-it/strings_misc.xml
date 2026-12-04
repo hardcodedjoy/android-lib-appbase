@@ -69,4 +69,5 @@ SOFTWARE.
     <string name="one_time_payment">(pagamento una tantum)</string>
     <string name="tap_to_buy">(tocca per acquistare)</string>
     <string name="pro_features_intro">Sblocca ulteriori funzionalità pro:</string>
+    <string name="unknown">sconosciuto</string>
 </resources>

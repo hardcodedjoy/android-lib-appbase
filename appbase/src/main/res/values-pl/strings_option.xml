@@ -218,4 +218,6 @@ SOFTWARE.
     <string name="option_camera_input">wejście z kamery</string>
     <string name="option_apply_to_all">zastosuj do wszystkich</string>
     <string name="option_system_default">domyślna systemu</string>
+    <string name="option_empty">puste</string>
+    <string name="option_none">brak</string>
 </resources>

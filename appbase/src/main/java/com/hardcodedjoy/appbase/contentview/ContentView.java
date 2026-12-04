@@ -50,7 +50,6 @@ import com.hardcodedjoy.appbase.activity.ActivityUtil;
 import com.hardcodedjoy.appbase.activity.SingleActivity;
 import com.hardcodedjoy.appbase.gui.ThemeUtil;
 import com.hardcodedjoy.appbase.popup.Popup;
-import com.hardcodedjoy.appbase.popup.PopupAsk;
 import com.hardcodedjoy.appbase.popup.PopupError;
 import com.hardcodedjoy.appbase.popup.PopupInfo;
 
@@ -332,56 +331,6 @@ public class ContentView extends LinearLayout {
 
     static public OutputStream openOutputStream(Uri uri, String mode) throws FileNotFoundException {
         return getActivity().getContentResolver().openOutputStream(uri, mode);
-    }
-
-    static public void showPopupThisIsPremiumFeature(Runnable onMoreDetails) {
-        String title = ContentView.getString(R.string.title_premium_feature);
-        String message = ContentView.getString(R.string.this_is_a_premium_feature);
-        String positive = ContentView.getString(R.string.btn_more_details);
-        String negative = ContentView.getString(R.string.btn_ok);
-        PopupAsk popupAsk = new PopupAsk(title, message, positive, negative) {
-            @Override
-            public void onOK() {
-                if(onMoreDetails != null) { onMoreDetails.run(); }
-            }
-        };
-        popupAsk.enableDismissByOutsideClick();
-        popupAsk.show();
-    }
-
-    static public void showPopupFreeVersionLimitation(String message,
-                                                      Runnable onAccept,
-                                                      Runnable onMoreDetails) {
-        String title = ContentView.getString(R.string.title_free_version);
-        String positive = ContentView.getString(R.string.btn_more_details);
-        String negative = ContentView.getString(R.string.btn_ok);
-        PopupAsk popupAsk = new PopupAsk(title, message, positive, negative) {
-            @Override
-            public void onOK() { if(onMoreDetails != null) { onMoreDetails.run(); } }
-        };
-
-        if(onAccept != null) {
-            popupAsk.getBtnNegative().setOnClickListener(view -> {
-                removePopUp(popupAsk);
-                onAccept.run();
-            });
-        }
-
-        popupAsk.enableDismissByOutsideClick();
-        popupAsk.show();
-    }
-
-    static public void showPopupFreeVersionLimitation(int messageStringId,
-                                                      Runnable onMoreDetails) {
-        String message = getString(messageStringId);
-        showPopupFreeVersionLimitation(message, null, onMoreDetails);
-    }
-
-    static public void showPopupFreeVersionLimitation(int messageStringId,
-                                                      Runnable onAccept,
-                                                      Runnable onMoreDetails) {
-        String message = getString(messageStringId);
-        showPopupFreeVersionLimitation(message, onAccept, onMoreDetails);
     }
 
     static public void waitUntil(AtomicBoolean atomicBooleanModifiedByOtherThread) {

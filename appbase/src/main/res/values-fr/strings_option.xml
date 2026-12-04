@@ -218,4 +218,6 @@ SOFTWARE.
     <string name="option_camera_input">entrée caméra</string>
     <string name="option_apply_to_all">appliquer à tout</string>
     <string name="option_system_default">par défaut du système</string>
+    <string name="option_empty">vide</string>
+    <string name="option_none">aucun</string>
 </resources>

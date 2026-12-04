@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Моля, изберете тази папка в следващия изглед.</string>
     <string name="please_allow_in_app_info_permissions">Моля, разрешете разрешения в Информация за приложението -> Разрешения</string>
     <string name="cannot_dnd">Не може да се забрани звънене и вибриране. Моля, разрешете достъпа от Настройки на Android -> Приложения и уведомления -> Разширени -> Специален достъп до приложения -> Достъп до Не да се безпокоите</string>
+    <string name="info_storage_access_required">Изисква се достъп до паметта</string>
 </resources>

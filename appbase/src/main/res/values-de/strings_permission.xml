@@ -29,4 +29,5 @@ SOFTWARE.
     <string name="permission_required_please_select_folder">Bitte wählen Sie den Ordner in der nächsten Ansicht.</string>
     <string name="please_allow_in_app_info_permissions">Bitte erteilen Sie Berechtigungen in App-Info -&gt; Berechtigungen</string>
     <string name="cannot_dnd">Klingeln und Vibration können nicht deaktiviert werden. Bitte gewähren Sie den Zugriff über Android-Einstellungen -> Apps &amp; Benachrichtigungen -> Erweitert -> Spezielle App-Zugriffsrechte -> Störungsfreier Zugang</string>
+    <string name="info_storage_access_required">Speicherzugriff erforderlich</string>
 </resources>

@@ -218,4 +218,6 @@ SOFTWARE.
     <string name="option_camera_input">вход от камера</string>
     <string name="option_apply_to_all">прилагане за всички</string>
     <string name="option_system_default">по подразбиране за системата</string>
+    <string name="option_empty">празно</string>
+    <string name="option_none">няма</string>
 </resources>

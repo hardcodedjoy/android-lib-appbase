@@ -406,4 +406,26 @@ SOFTWARE.
     <string name="title_active">Активно</string>
     <string name="title_unlocked">Отключено</string>
     <string name="title_available_products">Налични продукти</string>
+    <string name="title_pro_feature">ПРО Функция</string>
+    <string name="title_added_successfully">Добавено успешно</string>
+    <string name="title_microphone">Микрофон</string>
+    <string name="title_headphones">Слушалки</string>
+    <string name="title_unit">Единица</string>
+    <string name="title_data_representation">Представяне на данните</string>
+    <string name="title_output_data_type">Изходен тип данни</string>
+    <string name="title_mode_bin">Двоичен</string>
+    <string name="title_mode_dec">Десетичен</string>
+    <string name="title_on_color">Цвят при ВКЛ.</string>
+    <string name="title_off_color">Цвят при ИЗКЛ.</string>
+    <string name="title_handle_color">Цвят на дръжката</string>
+    <string name="title_endianness_byte_order">Ред на байтовете (Endianness)</string>
+    <string name="title_output_mode">Режим на извеждане</string>
+    <string name="title_locale">Регион</string>
+    <string name="title_language">Език</string>
+    <string name="title_voice">Глас</string>
+    <string name="title_pitch">Височина на тона</string>
+    <string name="title_speaking_rate">Скорост на говора</string>
+    <string name="title_target_bucket">Целеви капацитет (Target bucket)</string>
+    <string name="title_sample_rate">Чест. на дискретизация</string>
+    <string name="title_model_file">Файл на модела</string>
 </resources>

@@ -90,4 +90,5 @@ SOFTWARE.
     <string name="please_choose_plan">Bitte wählen Sie unten einen Plan aus, um diese Vorteile zu nutzen.</string>
     <string name="purchases_successfully_restored">Käufe erfolgreich wiederhergestellt!</string>
     <string name="no_prev_purchases_found">Keine früheren Käufe für dieses Google-Konto gefunden.</string>
+    <string name="you_already_own_this_item">Du besitzt diesen Artikel bereits.</string>
 </resources>

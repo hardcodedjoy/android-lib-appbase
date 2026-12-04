@@ -115,27 +115,13 @@ public class SingleActivity extends Activity {
         // Use standard window edge-to-edge flag handling for API 35+
         WindowCompat.setDecorFitsSystemWindows(window, false);
 
-        /*ViewCompat.setOnApplyWindowInsetsListener(window.getDecorView(),
-                (v, insets) -> {
-                    Insets bars = insets.getInsets(
-                            WindowInsetsCompat.Type.systemBars()
-                                    | WindowInsetsCompat.Type.displayCutout()
-                    );
-                    v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
-                    return WindowInsetsCompat.CONSUMED;
-                });*/
-
-
         ViewCompat.setOnApplyWindowInsetsListener(window.getDecorView(),
                 (v, insets) -> {
-                    // Check if we are currently in immersive fullscreen mode
-                    boolean isImmersive = (currentWindowDisplayMode == WindowDisplayMode.IMMERSIVE_FULLSCREEN);
-
-                    // In immersive mode, we drop the cutout type so padding is 0 around the camera
-                    int insetTypes = isImmersive
-                            ? WindowInsetsCompat.Type.systemBars()
-                            : (WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
-
+                    int insetTypes = WindowInsetsCompat.Type.systemBars() |
+                                     WindowInsetsCompat.Type.displayCutout();
+                    if(currentWindowDisplayMode == WindowDisplayMode.IMMERSIVE_FULLSCREEN) {
+                        insetTypes = 0;
+                    }
                     Insets bars = insets.getInsets(insetTypes);
                     v.setPadding(bars.left, bars.top, bars.right, bars.bottom);
                     return WindowInsetsCompat.CONSUMED;
@@ -333,9 +319,10 @@ public class SingleActivity extends Activity {
 
         switch (mode) {
             case NORMAL_BARS_THEMED_FG:
-                // not fullscreen
-                // colorForeground around the camera hole,
-                // colorForeground as notification bar
+                // colorForeground under 3-button navbar
+                // colorForeground under the camera hole, show notifications
+                // If no camera hole -> show notification bar, with colorForeground BG
+
                 window.getDecorView().setBackgroundColor(ThemeUtil.getColor(
                         this, android.R.attr.colorForeground));
                 // legacy window.addFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
@@ -347,9 +334,10 @@ public class SingleActivity extends Activity {
                 break;
 
             case NORMAL_BARS_THEMED_BG:
-                // not fullscreen
-                // colorBackground around the camera hole,
-                // colorBackground as notification bar
+                // colorBackground under 3-button navbar
+                // colorBackground under the camera hole, show notifications
+                // If no camera hole -> show notification bar, with colorBackground BG
+
                 window.getDecorView().setBackgroundColor(ThemeUtil.getColor(
                         this, android.R.attr.colorBackground));
                 // legacy window.addFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
@@ -361,9 +349,10 @@ public class SingleActivity extends Activity {
                 break;
 
             case NORMAL_BARS_BLACK:
-                // not fullscreen
-                // BLACK color around the camera hole,
-                // BLACK color as notification bar
+                // BLACK color under 3-button navbar
+                // BLACK color under the camera hole, show notifications
+                // If no camera hole -> show notification bar, with BLACK BG
+
                 window.getDecorView().setBackgroundColor(Color.BLACK);
                 // legacy window.addFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
                 // legacy window.clearFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
@@ -374,44 +363,36 @@ public class SingleActivity extends Activity {
                 break;
 
             case NORMAL_BARS_BLACK_HIDE_NOTIFICATIONS:
-                // not fullscreen
-                // BLACK color around the camera hole,
-                // BLACK color as notification bar
-                window.getDecorView().setBackgroundColor(Color.BLACK);
-                // legacy window.addFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
-                // legacy window.clearFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
-                controller.setSystemBarsBehavior(
-                        WindowInsetsControllerCompat.BEHAVIOR_DEFAULT);
+                // BLACK color under 3-button navbar
+                // BLACK color under the camera hole, hide notifications
+                // If no camera hole -> hide notification bar
+
+                window.getDecorView().setBackgroundColor(0xFF000000);
+                window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
+                window.addFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
                 controller.hide(WindowInsetsCompat.Type.statusBars());
                 controller.show(WindowInsetsCompat.Type.navigationBars());
+                controller.setSystemBarsBehavior(WindowInsetsControllerCompat
+                        .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
                 break;
 
             case IMMERSIVE_FULLSCREEN:
-                // black bar around the camera hole
+                // Extend image on the entire screen
+
                 window.getDecorView().setBackgroundColor(0xFF000000);
-                // legacy window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
-                // legacy window.addFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
-                controller.setSystemBarsBehavior(WindowInsetsControllerCompat
-                        .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+                window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
+                window.addFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN);
                 controller.hide(WindowInsetsCompat.Type.statusBars());
                 controller.hide(WindowInsetsCompat.Type.navigationBars());
+                controller.setSystemBarsBehavior(WindowInsetsControllerCompat
+                        .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
                 break;
         }
 
-        if(android.os.Build.VERSION.SDK_INT >= 28) {
+        if(android.os.Build.VERSION.SDK_INT >= 30) {
             WindowManager.LayoutParams params = window.getAttributes();
-            switch(mode) {
-                case NORMAL_BARS_BLACK:
-                case NORMAL_BARS_BLACK_HIDE_NOTIFICATIONS:
-                case IMMERSIVE_FULLSCREEN:
-                    params.layoutInDisplayCutoutMode = WindowManager.LayoutParams
-                            .LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
-                    break;
-                default:
-                    params.layoutInDisplayCutoutMode = WindowManager.LayoutParams
-                            .LAYOUT_IN_DISPLAY_CUTOUT_MODE_DEFAULT;
-                    break;
-            }
+            params.layoutInDisplayCutoutMode = WindowManager.LayoutParams
+                    .LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS;
             window.setAttributes(params);
         }
 
